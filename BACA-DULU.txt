@@ -1,0 +1,35 @@
+NGEKOS JOSS - PAKET APLIKASI
+============================
+
+Isi folder (semua harus tetap dalam SATU folder yang sama):
+  index.html                 -> aplikasinya
+  manifest.webmanifest       -> data nama, warna, ikon
+  sw.js                      -> agar bisa dibuka lagi saat internet putus
+  icon-192.png, icon-512.png, icon-maskable-512.png -> ikon aplikasi
+
+CARA 1 - DIPASANG DI HP SEPERTI APLIKASI (paling mudah, gratis)
+1. Unggah SEMUA isi folder ini ke hosting yang beralamat https://
+   - Netlify Drop : buka app.netlify.com/drop lalu seret folder ini
+   - GitHub Pages : unggah ke repository, aktifkan Pages
+   - Vercel       : unggah folder ini sebagai proyek
+2. Buka alamat webnya di HP.
+   - Android (Chrome): menu titik tiga -> "Pasang aplikasi" / "Instal aplikasi"
+   - iPhone (Safari) : tombol Bagikan -> "Tambahkan ke Layar Utama"
+3. Ikon Ngekos Joss muncul di layar utama, dibuka layar penuh tanpa
+   kolom alamat browser.
+
+CARA 2 - JADI FILE APK (untuk dibagikan di luar Play Store)
+1. Selesaikan Cara 1 dulu sampai aplikasi punya alamat https://
+2. Buka pwabuilder.com, tempel alamat webnya, lalu pilih Android.
+3. Unduh paket yang dihasilkan. Untuk Play Store perlu akun developer
+   (biaya sekali bayar dari Google).
+
+Catatan
+- Dibuka langsung sebagai file di HP (tanpa hosting), aplikasi tetap jalan
+  sebagai halaman web biasa, tapi tidak bisa dipasang seperti aplikasi.
+- Peta dan rute butuh internet. Tanpa internet, daftar kos, peringkat,
+  dan tombol WhatsApp tetap bisa dipakai.
+- Akun disimpan di HP masing-masing (tidak ada server).
+- Nomor WhatsApp 7 kos masih contoh. Ganti dulu sebelum dibagikan:
+  cari baris  const KOS=[  di index.html, ubah isi  p:"628120000000x".
+- Nomor admin: 081267236300 | Customer Service: 087760625782
